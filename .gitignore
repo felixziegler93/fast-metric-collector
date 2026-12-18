@@ -1,0 +1,11 @@
+# felixziegler93 local ignores (fb5e05)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+coverage.xml
